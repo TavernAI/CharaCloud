@@ -36,7 +36,7 @@ User permissions are controlled by the `users.status` field:
 
 Recommended (simplest) flow:
 
-1) Register a normal user via the UI/API.
+1) Register a normal user via the TavernAI/UI.
 2) Promote it in MySQL:
 
 ```sql
