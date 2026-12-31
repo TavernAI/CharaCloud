@@ -1,10 +1,10 @@
 # CharaCloud (historical backend)
 
-Backend for a shared public AI character library used with TavernAI.
+Backend for a shared public AI character library used with ![TavernAI](https://github.com/TavernAI/TavernAI-v1).
 
 ## History
 
-This backend powered one of the early shared public character databases for TavernAI.
+This backend powered one of the early shared public AI character databases for ![TavernAI](https://github.com/TavernAI/TavernAI-v1).
 
 - In active use from **March 2023** to **February 2026**.
 - Integrated directly into TavernAI (the app talked to this backend as a built-in library source).
