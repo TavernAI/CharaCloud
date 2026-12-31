@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>TavernAI</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../app/css/style.css">
+        <script src="../app/scripts/jquery-3.5.1.min.js"></script>
+        <script src="../app/scripts/login.js"></script>
+        <script src="../app/scripts/pageBuilder.js"></script>
+        <script src="../app/characterPage.js"></script>
+        <script src="../app/scripts/sha256.min.js"></script>
+        <script src="../app/scripts/cookie.js"></script>
+        <script src="../app/scripts/purify.min.js"></script>
+    </head>
+    <body>
+        <div id="login"></div>
+        <div id="header"></div>
+        
+        
+        <div id="back_button"><a href="/">Back</a></div>
+        <h1>Character</h1>
+        <div id="user_name"></div>
+        <div id="character_name"></div>
+        <div id="character"></div>
+        <a class="download_img_button" href="https://example.com/image.jpg" download>
+            <button>Download Character</button>
+        </a>
+        <div id="character_edit_block">
+            <form id="character_edit_form" action="javascript:void(null);" enctype="multipart/form-data" method="post">
+                <label for="image">Image:</label>
+                <input type="file" accept=".webp" name="image">
+                <button id="character_edit_button" type="button">Edit Character</button>
+            </form>
+
+        </div>
+        <div>
+            <form id="category_add_form">
+                <label for="categories-input">Categories:</label>
+                <input type="text" id="category_text_pole" name="categories">
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <div id="categories">
+        </div>
+        <div id="delete_character_button">Delete Character</div>
+    </body>
+</html>

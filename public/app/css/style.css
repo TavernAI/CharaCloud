@@ -1,0 +1,86 @@
+
+.user_button {
+    cursor: pointer;
+    display: inline-block;
+}
+
+.popup_user_sign {
+    top: 0;
+    position: absolute;
+    z-index: 2000;
+    background-color: white;
+    border: thin solid rgb(0,0,0);
+    border-radius: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+    padding: 15px;
+    width: min-content;
+    height: min-content;
+    display: none;
+}
+
+#signout_button {
+    display: none;
+}
+
+.user_character {
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.user_character img {
+    height: 100px;
+    width: auto;
+}
+
+#characters_list {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto auto;
+    grid-template-rows: auto auto auto;
+}
+
+.character_avatar img {
+    height: 100px;
+    width: auto;
+}
+
+.category div{
+    display: inline-block;
+}
+
+.delete_category_button {
+    cursor: pointer;
+}
+
+#character_edit_block {
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+#delete_character_button {
+    display: none;
+    cursor: pointer;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.user_bun_button {
+    cursor: pointer;
+    width: min-content;
+}
+
+
+#character_add_form {
+    display: none;
+}
+#categories {
+    display: none;
+}
+#character_edit_form {
+    display: none;
+}
+#category_add_form {
+    display: none;
+}
